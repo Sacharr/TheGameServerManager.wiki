@@ -1,1 +1,1 @@
-Welcome to the TheGameServerManager wiki!
+# Welcome to the TheGameServerManager wiki!
