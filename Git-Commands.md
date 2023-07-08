@@ -10,5 +10,5 @@
 # Create a new branch based off the current one youre on and switch to it
 `git checkout -b <branchName>`
 
-# Push your branch to the server
+# Push your branch/latest changes to the server
 `git push`
