@@ -1,7 +1,13 @@
-# Get the latest from the server
+# Get the latest from server but dont apply changes locally.
+'git fetch`
+
+# Get the latest from the server and apply those changes to your local branch.
 `git pull`
 
-# Create a new branch based off the current one youre on
+# Switch to an existing branch
+`git checkout <branchName>`
+
+# Create a new branch based off the current one youre on and switch to it
 `git checkout -b <branchName>`
 
 # Push your branch to the server
