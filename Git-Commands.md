@@ -1,5 +1,5 @@
 # Get the latest from server but dont apply changes locally.
-'git fetch`
+`git fetch`
 
 # Get the latest from the server and apply those changes to your local branch.
 `git pull`
