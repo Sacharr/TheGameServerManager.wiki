@@ -6,5 +6,3 @@
 
 # Push your branch to the server
 `git push`
-
-# Commit local changes
