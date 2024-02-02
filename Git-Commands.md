@@ -12,3 +12,6 @@
 
 ## Push your branch/latest changes to the server
 `git push`
+
+## Delete a local branch
+`git branch -D <branchToDelete>
