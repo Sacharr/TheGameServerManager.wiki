@@ -14,4 +14,4 @@
 `git push`
 
 ## Delete a local branch
-`git branch -D <branchToDelete>
+`git branch -D <branchToDelete>`
