@@ -15,3 +15,9 @@
 
 ## Delete a local branch
 `git branch -D <branchToDelete>`
+
+## Store(stash) local uncommitted changes
+`git stash'
+
+## Apply stored(stashed) changes to current branch
+'git stash apply'
